@@ -1,0 +1,11 @@
+# Datos del corpus (descargables de Kaggle)
+rotten_tomatoes_movies.csv
+rotten_tomatoes_critic_reviews.csv
+
+# Embeddings generados (se regeneran al ejecutar el notebook)
+embeddings_minilm.npy
+embeddings_mpnet.npy
+
+# Caches de Python
+__pycache__/
+.ipynb_checkpoints/
